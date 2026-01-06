@@ -1,4 +1,16 @@
 <xml xmlns="http://www.w3.org/1999/xhtml" collection="false">
+  ON EVERY NEW TICK:
+  IF no trade running:
+    IF price > MA50 AND prev close > MA50:
+       IF RSI between 55 and 65:
+          IF last 2 candles bullish:
+             IF cooldown passed:
+                BUY RISE (2 ticks)
+    ELSE IF price < MA50 AND prev close < MA50:
+       IF RSI between 35 and 45:
+          IF last 2 candles bearish:
+             IF cooldown passed:
+                BUY FALL (2 ticks)
   <variables>
     <variable type="" id="KS~rigR%([Hf1N~,(m*|">_Input List</variable>
     <variable type="" id="9dzem05%Tg3eTO3]E,at">_Period</variable>
@@ -182,7 +194,18 @@
                                         <value name="B">
                                           <block type="variables_get" id="jeeZiOJO,9+v4Ww?@v=.">
                                             <field name="VAR" id="%;5W@/98Auyt1}$/:gNM" variabletype="">tsEachSMA</field>
-                                          </block>
+                                          </block>ON EVERY NEW TICK:
+  IF no trade running:
+    IF price > MA50 AND prev close > MA50:
+       IF RSI between 55 and 65:
+          IF last 2 candles bullish:
+             IF cooldown passed:
+                BUY RISE (2 ticks)
+    ELSE IF price < MA50 AND prev close < MA50:
+       IF RSI between 35 and 45:
+          IF last 2 candles bearish:
+             IF cooldown passed:
+                BUY FALL (2 ticks)
                                         </value>
                                       </block>
                                     </value>
