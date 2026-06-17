@@ -2,36 +2,9 @@
   <variables>
     <variable type="" id=")GBreuB_:D(`#8gaW2nq">_Target_Profit_</variable>
     <variable type="" id="V^?p[N+q{%W|_`|z4:E{">_Stop_Loss_</variable>
-    <variable type="" id="5s0Zn=09IX?(XGtRVbOT">_First_Stake_</variable>
-    <variable type="" id="7)ol66Y140(i}Wx`+SJv">_Martingale_Factor_</variable>
-    <variable type="" id="X^oOwC{dTNpx@EyU;y?J">_Martingale_Level_</variable>
-    <variable type="" id="NZi,;[4vf{qN#@vrm2(Y">_Martingale_Start_After_</variable>
-    <variable type="" id="s-i@X_mKomU#J`^Ej7RX">put [Result is Win] here</variable>
-    <variable type="" id="#?xO8jnKjcER59(n{7.n">put [Contract Detail : profit] here</variable>
-    <variable type="" id="qo8Ow2yyjsxc!I%0OA,~">SpotBerjalan</variable>
-    <variable type="" id="y1~kSj)3)3,DG!WL+mTs">DigitList</variable>
-    <variable type="" id="+avvrAOn5-c|!2_FgBG9">DigitList_2</variable>
-    <variable type="" id="cgQpzu!SxW{FhdO?MM:8">DigitList3</variable>
-    <variable type="" id="^O%f~R:v=6X#49g[dCZS">_stake</variable>
-    <variable type="" id="luxMv_qeOslsYv)`T{7~">profit</variable>
-    <variable type="" id="Jt7w7Za$2kL~*besp-]8">Continue</variable>
-    <variable type="" id="nV}gdsb=J]j,$P86IAtU">N1</variable>
-    <variable type="" id="N1qmyX278I~FFUR}49cg">Digit 1</variable>
-    <variable type="" id="u;j|9+!3__k-+?5BK_1)">Digit 2</variable>
-    <variable type="" id="#_q#n*p$#BYb].9-=af*">Digit3</variable>
-    <variable type="" id="f?`Wg^6z=B{_OyG^vL+a">FirstStake</variable>
-    <variable type="" id="HRSBP.j*D@IAX0HXQb3.">T1</variable>
-    <variable type="" id="db/U/mL$(,Mb#Gj!(+BI">Welcome</variable>
-    <variable type="" id="={;UzzX3X:|VN*{adbiQ">TargetProfit</variable>
-    <variable type="" id="x~GyCXpVdR*.W|~]m8`f">win_count</variable>
-    <variable type="" id=".^le;5-+$-Ut+pIWC;4y">loss_count</variable>
-    <variable type="" id="b}FtWFghuv4Ge}TS7Y}!">Stoploss</variable>
-    <variable type="" id="k1xSU}TI6}(h)UKJ*.d2">MartiLossLevel</variable>
-    <variable type="" id="m,%1M//+B=e2w6_g!Z7{">Runs</variable>
-    <variable type="" id="nA9Wq}kQV:m;dJ,t@NT|">MartiFactor</variable>
-    <variable type="" id="OuJAR5[Xqm%M0nBZR]K#">loss_level</variable>
-    <variable type="" id="9dHD9:g3{||mM9#)%c@^">LDP</variable>
-    <variable type="" id="Hxn5=eZZ-l$R458/v/ba">MartiStart</variable>
+    <variable type="" id="5s0Zn=09IX?(XGtRVbOT">_Stake_</variable>
+    <variable type="" id="7)ol66Y140(i}Wx`+SJv">_Martingale_Factor_</variable 
+    <variable type="" id="s-i@X_mKomU#J`^Ej7RX">_Entry point_</variable
   </variables>
   <block type="trade" id="xgH69|xFn9=70w.*3Vo@" x="0" y="0">
     <field name="MARKET_LIST">synthetic_index</field>
