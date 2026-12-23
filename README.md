@@ -50,7 +50,12 @@ A high win chance pays less for each win, so it does not mean profit. Any bot ca
 
 ## Bot files in this repository
 
-You can still download the bot files (XML) and use them in Deriv Bot:
+You can still download the bot files (XML) and use them in Deriv Bot. They are in two folders:
+
+- **[bots](bots):** bots that you can also run on [Dtrado Bot](https://bot.dtrado.com/).
+- **[old-bots](old-bots):** all the other bots.
+
+How to use a file:
 
 1. [Download all bot files](https://github.com/DerivBots/Free-Dbots/archive/refs/heads/main.zip) and unzip them.
 2. Open [Deriv Bot](https://bot.deriv.com/) and log in.
